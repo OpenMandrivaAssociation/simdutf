@@ -1,11 +1,11 @@
-%define major 25
+%define major 31
 %define libname %mklibname simdutf
 %define devname %mklibname simdutf -d
 
 Name:		simdutf
-Version:	7.3.0
+Version:	8.0.0
 Release:	1
-Source0:	https://github.com/simdutf/simdutf/archive/refs/tags/v%{version}.tar.gz
+Source0:	https://github.com/simdutf/simdutf/archive/v%{version}/%{name}-%{version}.tar.gz
 Summary:	Unicode (UTF8/UTF16/UTF32) and Base64 library using SIMD instructions
 URL:		https://github.com/simdutf/simdutf
 License:	Apache-2.0
@@ -14,14 +14,14 @@ BuildRequires:	cmake
 BuildSystem:	cmake
 
 %description
-Unicode (UTF8/UTF16/UTF32) and Base64 library using SIMD instructions
+Unicode (UTF8/UTF16/UTF32) and Base64 library using SIMD instructions.
 
 %package -n %{libname}
 Summary:	Unicode (UTF8/UTF16/UTF32) and Base64 library using SIMD instructions
 Group:		System/Libraries
 
 %description -n %{libname}
-Unicode (UTF8/UTF16/UTF32) and Base64 library using SIMD instructions
+Unicode (UTF8/UTF16/UTF32) and Base64 library using SIMD instructions.
 
 %package -n %{devname}
 Summary:	Development files for %{name}
@@ -31,7 +31,7 @@ Requires:	%{libname} = %{EVRD}
 %description -n %{devname}
 Development files (Headers etc.) for %{name}.
 
-Unicode (UTF8/UTF16/UTF32) and Base64 library using SIMD instructions
+Unicode (UTF8/UTF16/UTF32) and Base64 library using SIMD instructions.
 
 %prep
 %autosetup -p1
