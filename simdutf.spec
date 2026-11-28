@@ -1,9 +1,9 @@
-%define major 31
+%define major 39
 %define libname %mklibname simdutf
 %define devname %mklibname simdutf -d
 
 Name:		simdutf
-Version:	9.0.0
+Version:	9.5.0
 Release:	1
 Source0:	https://github.com/simdutf/simdutf/archive/v%{version}/%{name}-%{version}.tar.gz
 Summary:	Unicode (UTF8/UTF16/UTF32) and Base64 library using SIMD instructions
@@ -12,6 +12,8 @@ License:	Apache-2.0
 Group:		System/Libraries
 BuildRequires:	cmake
 BuildSystem:	cmake
+# The test executables are part of the default target and are not installed.
+BuildOption:	-DSIMDUTF_TESTS:BOOL=OFF
 
 %description
 Unicode (UTF8/UTF16/UTF32) and Base64 library using SIMD instructions.
@@ -38,6 +40,9 @@ Unicode (UTF8/UTF16/UTF32) and Base64 library using SIMD instructions.
 
 %files
 %{_bindir}/*
+%{_mandir}/man1/fastbase64.1*
+%{_mandir}/man1/fastbase64.coreutils.1*
+%{_mandir}/man1/sutf.1*
 
 %files -n %{libname}
 %{_libdir}/*.so.%{major}*
