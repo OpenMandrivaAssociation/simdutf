@@ -3,7 +3,7 @@
 %define devname %mklibname simdutf -d
 
 Name:		simdutf
-Version:	9.5.0
+Version:	9.5.1
 Release:	1
 Source0:	https://github.com/simdutf/simdutf/archive/v%{version}/%{name}-%{version}.tar.gz
 Summary:	Unicode (UTF8/UTF16/UTF32) and Base64 library using SIMD instructions
